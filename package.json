@@ -2,8 +2,10 @@
   "name": "k-progress-v3",
   "version": "1.0.0",
   "main": "./dist/k-progress.umd.min.js",
+  "types": "index.d.ts",
   "files": [
-    "dist"
+    "dist",
+    "index.d.ts"
   ],
   "private": false,
   "scripts": {
